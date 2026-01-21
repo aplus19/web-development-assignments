@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Alumi Registration Form
+        </title>
+         <link rel="stylesheet" href="./webstyle.css">
+          <link rel="icon" href="./pics/title.png" type="image/x-icon">
+        <style>
+            main{
+                width: 90;
+                margin: 0.25vh;
+                text-align: left;
+                padding-left: 2%;
+            }
+            label{
+                display: inline-block;
+                width: 30%;
+            }
+            table input{
+                background:#0066cc;
+            }
+            form button{
+                border-color: brown;
+            }
+          :required::after{
+            content: "*";
+            color:red;
+            font-weight: bolder;
+
+          }
+
+        </style>
+    </head>
+    <header>  Alumi Registration Form</header>
+        <nav>
+            <ul>
+               <li><a href="index.html">  Autobiography</a></li>
+                <li><a href="list.html">Favorite Meals</a></li>
+                    <span></span></a>
+                <a href="table.html"><li>Result</li></a>
+                <a href="form.html"><li>form</li></a>
+                <a href="tymtable.html"><li>Personal Timetable</li></a> 
+            </ul>
+             </nav>
+            <body>
+                <main style="text-decoration-color: black;">
+                    <form action="post">
+                <form style="text-decoration-color: black;" >
+                <label>Frist Name:</label>
+                <input type="text" name="fristname" style="width: 20%; max-width: 20%;" requried placeholder="Frist Name"><br><br>
+                <label> Surname:</label>
+                <input type="text" name="Surname"  style="width: 20%; max-width: 20%;" required placeholder="Surname"><br><br>
+                <label> Nick Name:</label>
+                <input type="text" style="width: 20%; max-width: 20%;"  name="nickname"><br>
+                <label> Gender </label>
+                <select name="Gender">
+                    <option>Male</option>
+                    <option>Female</option>
+                </select><br><br>
+                <label>Date of Birth</label>
+                <input type="date"  name="dob"requried><br><br>
+                <label>Phone Number</label>
+                <input type="numbers" name="Phone" placeholder="+233*"><br><br>
+                <label>Email Address</label>
+                <input type="email"  style="width: 20%; max-width: 20%;" name="email"><br><br>
+                
+<fieldset>
+                <label>Former Basic School Attend: </label>
+                <input type="text" style="width: 30%; max-width: 30%;" name="basic school"required placeholder="eg.Tema International School"><br><br>
+                <label>Region of Basic School</label>
+                <select name="Region">
+                    <option>Greater Accra</option>
+                    <option>Central Region</option>
+                    <option>Ashanti Region</option>
+                    <option>Eastern Region</option>
+                    <option>upper East  Region</option>
+                    <option>Upper West Region</option>
+                    <option>Volta Region</option>
+                    <option>oti Region</option>
+                    <option>Western Region</option>
+                    <option>Western North</option>
+                    <option>Bono East Region</option>
+                    <option>Bono Region</option>
+                    <option>Ahafo Region</option>
+                    <option>Savannah Region</option>
+                    <option>North East Region</option>
+                </select><br><br>
+                <label>House</label>
+                <input type="text" style="width: 25%; max-width: 25%;" name="House" required placeholder="eg.Annor House"><br><br>
+                <label>Dormitory:</label>
+                <input type="text" style="width: 20%; max-width: 20%;" name="dorm" required><br><br>
+                <label>Programme Offered:</label>
+                <select name="programe">
+                    <option>General Art</option>
+                    <option>Bussines</option>
+                    <option>General Science</option>
+                    <option>Home Economics</option>
+                    <option>Agriculture</option>
+                    <option>Visual Art</option><br><br>
+                </select><br><br>
+                <label>Date Entered SHS</label>
+                <input type="date" name="dateEntered"><br><br>
+                <label>Date Completed</label>
+                <input type="date" name="dateCompleted">
+                </fieldset>
+
+                 <fieldset>
+                <label>Leadership Roles(if any)</label>
+                <input type="text" style="width: 25%; max-width: 25%;" name="roles" placeholder="eg.School Prefect, House Captin">
+                <br><br>
+                <label>Clubs/Association</label>
+                <input type="text"  style="width: 20%; max-width: 20%;"name="clubs" placeholder="Cadet, Debate"><br><br>
+                </fieldset>
+
+                 <fieldset>
+                <label>Occupation</label>
+                <input type="text" style="width: 20%; max-width: 20%;" name="Occupation"><br><br>
+                <label>Current city</label>
+                <input type="text" name="city"><br><br>
+                <label>Current Region</label>
+                <select name="Region">
+                    <option>Greater Accra</option>
+                    <option>Central Region</option>
+                    <option>Ashanti Region</option>
+                    <option>Eastern Region</option>
+                    <option>upper East  Region</option>
+                    <option>Upper West Region</option>
+                    <option>Volta Region</option>
+                    <option>oti Region</option>
+                    <option>Western Region</option>
+                    <option>Western North</option>
+                    <option>Bono East Region</option>
+                    <option>Bono Region</option>
+                    <option>Ahafo Region</option>
+                    <option>Savannah Region</option>
+                    <option>North East Region</option>
+                </select><br><br>
+                <label>Short Bio/About You</label>
+                <textarea name="Bio"   cols="40" rows="5 align=center"
+                 placeholder="Write something about your self"></textarea><br><br>
+                 <button type="submit">Submit Registration</button>
+                 <button type="reset">Clear Form</button>
+                 </fieldset>
+            </form>
+            </body>
+        </main>
+ <footer>Developed by IT GROUP 8 &reg; &trade; 2025</footer>
+        </html>
